@@ -1,0 +1,6 @@
+{
+  "name": "Josi Doces Gourmet",
+  "description": "Confeitaria artesanal em Venâncio Aires — Bolos no pote, tortas gourmet, pudins, docinhos e açaí com pedido rápido via WhatsApp e Pix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
